@@ -1,0 +1,1 @@
+“We evaluated multicore scaling using OpenCV’s internal thread-parallel Gaussian blur implementation, which leverages Intel TBB to distribute convolution work across CPU cores. This approach eliminates Python-level process overhead while directly exposing true multicore behavior.”

@@ -1,0 +1,28 @@
+The threshold parameter determines the point at which parallel merge sort transitions 
+from sequential to parallel execution. It balances computation versus communication overhead.
+For small arrays, multiprocessing overhead dominates, making sequential sorting faster. 
+As input size increases, parallel execution becomes advantageous. 
+Empirically tuning this threshold ensures maximum performance and scalability across varying workloads.
+
+
+
+
+.
+
+🧠 Research Tip
+
+When you analyze results later, you can correlate:
+
+Threshold value
+
+Array size
+
+Speedup and efficiency
+
+→ to determine the optimal threshold point (where parallelization becomes beneficial).
+That graph alone can be a strong figure in your paper.
+
+
+
+“For very small datasets (e.g., ≤10,000 elements), the measured parallel execution times were near zero due to Python’s timing precision 
+and negligible computational load. These were excluded from performance comparisons.”
